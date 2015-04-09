@@ -1,11 +1,11 @@
 # Solar System in My City
 
 ## Basics
-* [[Basics/Scaling]]
+* [[Scaling]]
 
 ## Ideas
-* [[Ideas/Real World Models]]
-* [[Ideas/Ingress Style]]
-* [[Ideas/Geocaching]]
-* [[Ideas/Educational Content]]
-* [[Ideas/Augmented Reality]]
+* [[Real World Models]]
+* [[Ingress Style]]
+* [[Geocaching]]
+* [[Educational Content]]
+* [[Augmented Reality]]
